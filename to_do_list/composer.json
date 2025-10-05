@@ -1,0 +1,15 @@
+{
+    "name": "dev-tu-tt/to_do_list",
+    "autoload": {
+        "psr-4": {
+            "DevTuTt\\ToDoList\\": "App/"
+        }
+    },
+    "authors": [
+        {
+            "name": "thanhtu0910",
+            "email": "tuantu091005@gmail.com"
+        }
+    ],
+    "require": {}
+}
